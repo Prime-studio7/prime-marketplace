@@ -1,0 +1,12 @@
+# Fenix Studios Marketplace
+# Premium FiveM Digital Marketplace
+
+name = "fenix-studios-marketplace"
+prisma_schema = "prisma/schema.prisma"
+
+[generator.client]
+provider = "prisma-client-js"
+
+[datasource.db]
+provider = "mysql"
+url = env("DATABASE_URL")
