@@ -71,7 +71,7 @@ export function ProductCard({ product, variant = "default" }: ProductCardProps) 
               isWishlisted ? "text-red-400 bg-red-500/20" : "hover:bg-white/20"
             )}
           >
-            <Heart className="h-5 w-5" fill={isWishlisted ? "currentColor" : "none"} stroke={isWishlisted ? 0 : 2} strokeWidth={2} />
+            <Heart className="h-5 w-5" fill={isWishlisted ? "currentColor" : "none"} stroke={isWishlisted ? "0" : "2"} strokeWidth={2} />
           </button>
           <button
             onClick={(e) => {

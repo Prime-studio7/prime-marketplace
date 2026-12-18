@@ -1,5 +1,3 @@
-"use client";
-
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 
@@ -36,10 +34,11 @@ export function truncate(text: string, length: number): string {
   return text.slice(0, length).trim() + "...";
 }
 
-export function parseImages(jsonString: string | null): string[] {
-  if (!jsonString) return [];
+export function parseImages(images: string[] | string | null | undefined): string[] {
+  if (!images) return [];
+  if (Array.isArray(images)) return images;
   try {
-    const parsed = JSON.parse(jsonString);
+    const parsed = JSON.parse(images);
     return Array.isArray(parsed) ? parsed : [];
   } catch {
     return [];

@@ -5,7 +5,7 @@ import { useSession } from "@/contexts/auth-context";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { User, Mail, ShieldCheck, Settings, Logout } from "lucide-react";
+import { User, Mail, ShieldCheck, Settings, LogOut as Logout } from "lucide-react";
 
 export default function ProfilePage() {
   const { user, logout } = useSession();

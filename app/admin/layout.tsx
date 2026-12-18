@@ -1,3 +1,5 @@
+"use client";
+
 import Link from "next/link";
 import { useState } from "react";
 import { useSession } from "@/contexts/auth-context";
@@ -11,7 +13,7 @@ import {
   HelpCircle,
   ShieldCheck,
   Settings,
-  Logout,
+  LogOut as Logout,
   Menu,
   X,
   ChevronRight,

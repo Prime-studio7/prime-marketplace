@@ -1,4 +1,4 @@
-import { SignJWT, jwtVerify } from "jose";
+import { SignJWT, jwtVerify, type JWTPayload } from "jose";
 import { cookies } from "next/headers";
 import { prisma } from "./db";
 
@@ -14,7 +14,7 @@ export interface SessionUser {
   avatar: string | null;
 }
 
-export async function signToken(payload: object): Promise<string> {
+export async function signToken(payload: JWTPayload): Promise<string> {
   return await new SignJWT(payload)
     .setProtectedHeader({ alg: "HS256" })
     .setIssuedAt()

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { formatPrice } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
-import { Download, ExternalLink, ShieldCheck, Cube } from "lucide-react";
+import { Download, ExternalLink, ShieldCheck, Box as Cube } from "lucide-react";
 
 const purchases = [
   {
@@ -80,13 +80,11 @@ export default function MyPurchasesPage() {
                   </div>
 
                   <div className="flex gap-3">
-                    <Button
-                      href={purchase.downloadUrl}
-                      variant="outline"
-                      size="sm"
-                    >
-                      <Download className="h-4 w-4 mr-2" /> Download
-                    </Button>
+                    <Link href={purchase.downloadUrl} target="_blank" rel="noopener noreferrer">
+                      <Button variant="outline" size="sm">
+                        <Download className="h-4 w-4 mr-2" /> Download
+                      </Button>
+                    </Link>
                     <Button
                       size="sm"
                       onClick={() => {}}

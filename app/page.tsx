@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, Play, Star, Users, Cube, Zap, ShieldCheck } from "lucide-react";
+import { ArrowRight, Play, Star, Users, Box as Cube, Zap, ShieldCheck } from "lucide-react";
 import { ProductCard } from "@/components/products/product-card";
 import { cn } from "@/lib/utils";
 import { formatPrice } from "@/lib/utils";
@@ -20,7 +20,8 @@ const featuredProducts = [
     shortDescription: "Complete police MDT with CAD integration.",
     price: 29.99,
     comparePrice: 49.99,
-    category: { name: "ESX" },
+    categoryId: "esx",
+    category: { id: "esx", name: "ESX", slug: "esx", sortOrder: 0, isActive: true, createdAt: new Date() },
     isESX: true,
     isQBCore: false,
     isQBox: false,
@@ -51,7 +52,8 @@ const featuredProducts = [
     shortDescription: "High-quality MLO interiors.",
     price: 49.99,
     comparePrice: 79.99,
-    category: { name: "MLO" },
+    categoryId: "mlo",
+    category: { id: "mlo", name: "MLO", slug: "mlo", sortOrder: 0, isActive: true, createdAt: new Date() },
     isESX: false,
     isQBCore: false,
     isQBox: false,
@@ -82,7 +84,8 @@ const featuredProducts = [
     shortDescription: "Vehicle dealership with financing.",
     price: 39.99,
     comparePrice: null,
-    category: { name: "QB-Core" },
+    categoryId: "qbcore",
+    category: { id: "qbcore", name: "QB-Core", slug: "qbcore", sortOrder: 0, isActive: true, createdAt: new Date() },
     isESX: false,
     isQBCore: true,
     isQBox: false,
@@ -115,7 +118,8 @@ const topSellers = [
     shortDescription: "Clean, modern HUD for FiveM servers.",
     price: 19.99,
     comparePrice: 29.99,
-    category: { name: "Standalone" },
+    categoryId: "standalone",
+    category: { id: "standalone", name: "Standalone", slug: "standalone", sortOrder: 0, isActive: true, createdAt: new Date() },
     rating: 4.9,
     reviewCount: 203,
     images: [],
@@ -128,7 +132,8 @@ const topSellers = [
     shortDescription: "Full gang warfare and territory control system.",
     price: 34.99,
     comparePrice: null,
-    category: { name: "ESX" },
+    categoryId: "esx",
+    category: { id: "esx", name: "ESX", slug: "esx", sortOrder: 0, isActive: true, createdAt: new Date() },
     rating: 4.8,
     reviewCount: 156,
     images: [],
@@ -141,7 +146,8 @@ const topSellers = [
     shortDescription: "Modern phone with customizable apps and features.",
     price: 24.99,
     comparePrice: 34.99,
-    category: { name: "QB-Core" },
+    categoryId: "qbcore",
+    category: { id: "qbcore", name: "QB-Core", slug: "qbcore", sortOrder: 0, isActive: true, createdAt: new Date() },
     rating: 4.7,
     reviewCount: 189,
     images: [],

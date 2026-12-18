@@ -1,11 +1,14 @@
+"use client";
+
 import { products } from "@/data/products";
 import Link from "next/link";
 import { formatPrice, getDiscountPercentage, parseImages, cn } from "@/lib/utils";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { ProductCard } from "@/components/products/product-card";
 import { useCart } from "@/hooks/use-cart";
 import { useToast } from "@/hooks/use-toast";
-import { Star, ChevronRight, Download, Play, Github, ExternalLink, Cube } from "lucide-react";
+import { Star, ChevronRight, Download, Play, Github, ExternalLink, Box as Cube } from "lucide-react";
 import { useState } from "react";
 
 export default function ProductDetailPage({

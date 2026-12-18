@@ -5,7 +5,7 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
-import { Plus, Search, Trash2, Edit2 as Edit3, Package, Cube, X as XIcon } from "lucide-react";
+import { Plus, Search, Trash2, Edit2 as Edit3, Package, Box as Cube, X as XIcon } from "lucide-react";
 
 const products = [
   { id: "1", name: "Premium Police MDT System", category: "ESX", price: "$29.99", stock: 999, featured: true, status: "Active" },
@@ -164,7 +164,7 @@ export default function AdminProductsPage() {
             </form>
           </div>
         </div>
-      </div>
+      )}
     </div>
   );
 }

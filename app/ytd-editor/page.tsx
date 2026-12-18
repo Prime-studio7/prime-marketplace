@@ -87,7 +87,7 @@ export default function YTDEditorPage() {
                           size="sm"
                           onClick={() => setIsEditing(!isEditing)}
                         >
-                          {isEditing ? "Done" : <EditIcon className="h-4 w-4" /> Edit Name}
+                          {isEditing ? "Done" : <><EditIcon className="h-4 w-4" /> Edit Name</>}
                         </Button>
                         <Button variant="outline" size="sm">
                           <Download className="h-4 w-4 mr-2" /> Download

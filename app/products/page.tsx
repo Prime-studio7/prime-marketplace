@@ -1,10 +1,12 @@
+"use client";
+
 import { products, categories } from "@/data/products";
 import { ProductCard } from "@/components/products/product-card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
-import { Search, SlidersHorizontal, ArrowUpDown, Cube } from "lucide-react";
+import { Search, SlidersHorizontal, ArrowUpDown, Box as Cube } from "lucide-react";
 import Link from "next/link";
 import { useState, useMemo } from "react";
 import { formatPrice } from "@/lib/utils";
@@ -20,7 +22,7 @@ export default function ProductsPage() {
       .filter((p) => {
         const matchesSearch =
           p.name.toLowerCase().includes(search.toLowerCase()) ||
-          p.shortDescription.toLowerCase().includes(search.toLowerCase());
+          (p.shortDescription?.toLowerCase().includes(search.toLowerCase()) ?? false);
         const matchesCategory =
           categoryFilter === "all" || p.categoryId === categoryFilter;
         const matchesFramework =

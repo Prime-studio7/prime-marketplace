@@ -186,5 +186,3 @@ export default function DocsPage() {
     </div>
   );
 }
-
-import Link from "next/link";
